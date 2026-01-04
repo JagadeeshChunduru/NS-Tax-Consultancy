@@ -1,0 +1,289 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f5f5; /* light grey page background */
+  color: #333;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Header */
+.ns-header {
+  background-color: #27ae60; /* solid green header */
+  color: white;
+  padding: 1.5rem 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.ns-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ns-header .logo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.nav-links a {
+  margin-left: 1.5rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+  color: #d4f7dc;
+}
+
+/* Hero Section */
+.ns-hero {
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  color: white;
+
+  background-image: url('assets/images/tax1.jpg'); /* keep original image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.ns-hero::after {
+  content: '';
+  position: absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.35); /* overlay to make text readable */
+  z-index:1;
+}
+.hero-content {
+  position: relative;
+  z-index:2;
+  max-width:900px;
+  margin:auto;
+}
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+.primary-btn, .green-btn {
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+.primary-btn {
+  background: #ffb400;
+  color: #000;
+}
+.primary-btn:hover {
+  background: #e6a200;
+}
+.green-btn {
+  background: #27ae60;
+  color: white;
+  margin-top: 2rem;
+}
+.green-btn:hover {
+  background: #1e8449;
+}
+
+/* Services */
+.ns-services {
+  background: #f9f9f9; /* light grey section */
+  padding: 5rem 0;
+}
+.ns-services h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2rem;
+  color: #27ae60;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 2rem;
+}
+.service-card {
+  background: #ffffff; /* keep image cards clean white */
+  border-radius: 12px;
+  text-align: center;
+  padding: 2rem 1rem;
+  transition: all 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.service-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+.service-card h3 {
+  font-size: 1.3rem;
+  color: #27ae60;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.service-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Process Section */
+.ns-process {
+  text-align: center;
+  margin: 60px auto;
+  padding: 40px 20px;
+  max-width: 1100px;
+}
+.ns-process h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+.green-text {
+  color: #27ae60;
+  font-weight: bold;
+}
+.process-steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  margin-bottom: 30px;
+}
+.step {
+  width: 160px;
+  height: 160px;
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: white;
+  padding: 20px 15px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: box-shadow 0.3s ease-in-out, filter 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.step:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+.step .icon {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+.step p {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0;
+}
+.arrow {
+  font-size: 2rem;
+  color: #27ae60;
+  margin: 0 10px;
+  flex-shrink: 0;
+}
+
+/* Why Choose Us */
+.choose-us-grid {
+  display:flex;
+  justify-content:space-between;
+  gap:2rem;
+  flex-wrap:wrap;
+  margin-top:2rem;
+}
+.no-box, .yes-box {
+  padding:2rem;
+  border-radius:12px;
+  color:white;
+  flex:1;
+  min-width:280px;
+}
+.no-box { background: #27ae60; }
+.yes-box { background: #2ecc71; }
+.choose-us-grid h3 { margin-bottom:1rem; }
+.choose-us-grid ul { list-style:none; padding-left:0; }
+.choose-us-grid li { margin-bottom:0.5rem; }
+
+/* FAQs */
+.ns-faqs { background: #f9f9f9; padding:4rem 0; }
+.ns-faqs h2 { text-align:center; margin-bottom:2rem; color:#27ae60; }
+.faq-list { max-width:800px; margin:auto; }
+.faq-item {
+  background:#ffffff; /* image-free card background */
+  border-radius:8px;
+  margin-bottom:1rem;
+  padding:1rem;
+  cursor:pointer;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+.faq-item h3 { margin-bottom:0.5rem; }
+.faq-item p { color:#555; margin-top:0.5rem; }
+
+/* Testimonials */
+.ns-testimonials { background: #f5f5f5; padding:4rem 0; }
+.ns-testimonials h2 { text-align:center; margin-bottom:3rem; color:#27ae60; }
+.testimonial-card {
+  background:#ffffff; /* keep testimonial image areas clean */
+  padding:1.5rem;
+  border-radius:12px;
+  margin:0 auto 1.5rem;
+  max-width:600px;
+  text-align:center;
+}
+
+/* Contact */
+.ns-contact { background: #27ae60; color:white; text-align:center; padding:4rem 1rem; }
+.ns-contact a { color:#eaffea; font-weight:bold; text-decoration:none; }
+.ns-contact a:hover { text-decoration:underline; }
+
+/* Footer */
+.ns-footer { background:#145a32; color:white; text-align:center; padding:1.5rem 0; }
+
+/* Responsive */
+@media (max-width:992px) {
+  .services-grid { grid-template-columns:1fr; }
+  .process-steps { flex-direction:column; }
+  .choose-us-grid { flex-direction:column; }
+}
+@media (max-width:576px) {
+  .hero-content h2 { font-size:1.7rem; }
+  .hero-content p { font-size:1rem; }
+  .primary-btn, .green-btn { padding:0.6rem 1.5rem; font-size:0.9rem; }
+}
+.contact-link {
+  color: #25D366;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
